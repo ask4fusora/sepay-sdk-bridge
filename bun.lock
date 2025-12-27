@@ -5,12 +5,12 @@
     "": {
       "name": "sepay-sdk-bridge",
       "dependencies": {
-        "@biomejs/biome": "^2.3.10",
-        "elysia": "1",
+        "elysia": "latest",
       },
       "devDependencies": {
-        "@types/bun": "1",
-        "typescript": "5",
+        "@biomejs/biome": "^2.3.10",
+        "bun-types": "^1",
+        "typescript": "^5",
       },
     },
   },
